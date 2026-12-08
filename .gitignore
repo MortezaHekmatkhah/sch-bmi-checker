@@ -1,0 +1,11 @@
+# Database
+students.sqlite
+students.sqlite-shm
+students.sqlite-wal
+
+# Local configuration
+.env
+
+# System files
+.DS_Store
+Thumbs.db
